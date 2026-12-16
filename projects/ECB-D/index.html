@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eddy Current Dynamometer</title>
+<meta name="claude:search" content="Portfolio page skeleton for an eddy current dynamometer engineering project. Six sections (scope, final design, manufacturing, testing, analytical modelling, future improvements) with a sticky navigation that highlights the current section. Placeholders for photos, click-to-load videos and graphs. Resembles an engineering project write-up or technical report summary.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+
+  <aside class="sidebar">
+    <a class="home" href="../../index.html" aria-label="Back to home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>
+      <span>Home</span>
+    </a>
+    <div class="brand">Eddy Current Dynamometer<small>Your Name · Project summary</small></div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#scope">1. Scope</a>
+      <a href="#design">2. Final Design</a>
+      <a href="#manufacturing">3. Manufacturing and Assembly</a>
+      <a href="#testing">4. Testing</a>
+      <a href="#modelling">5. Analytical Modelling</a>
+      <a href="#future">6. Future Improvements</a>
+    </nav>
+    <div class="actions">
+      <a class="btn btn-video" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener">Watch the YouTube video</a>
+      <a class="btn" href="technical-report.pdf" target="_blank" rel="noopener">Read the full technical report (PDF)</a>
+    </div>
+  </aside>
+
+  <main>
+
+    <!-- 1 SCOPE -->
+    <section id="scope">
+      <h1>Eddy Current Dynamometer</h1>
+      <p class="lead">[One-line headline: what I built and the key result]</p>
+      <figure>
+        <div class="ph hero">[HERO: system diagram]</div>
+        <figcaption>[Caption: what the viewer is looking at]</figcaption>
+      </figure>
+      <h3>Background and motivation</h3>
+      <p>[2 to 3 sentences on why this project exists.]</p>
+      <h3>Scope and deliverables</h3>
+      <ul>
+        <li>[Deliverable 1]</li>
+        <li>[Deliverable 2]</li>
+        <li>[Deliverable 3]</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-video" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener">Watch the YouTube video</a>
+        <a class="btn" href="technical-report.pdf" target="_blank" rel="noopener">Read the full technical report (PDF)</a>
+      </div>
+    </section>
+
+    <!-- 2 FINAL DESIGN -->
+    <section id="design">
+      <h2>2. Final Design</h2>
+      <p class="takeaway">A custom electromagnetic circuit built from limited, reused materials.</p>
+      <figure>
+        <div class="ph tall">[Final CAD + exploded view with callouts: stator assembly, rotor assembly, blender motor, custom tire shaft coupling]</div>
+        <figcaption>[Caption]</figcaption>
+      </figure>
+      <h3>The challenge</h3>
+      <p>After the first concept, the biggest hurdle was generating enough B-field for appreciable brake torque. Materials were already purchased, so I reused leftovers to build a circuit strong enough, on a budget.</p>
+      <h3>The solution</h3>
+      <p>Two E-cores facing each other, with electromagnet polarity arranged so their flux adds.</p>
+      <figure>
+        <div class="ph">[Diagram: magnetic circuit with flux arrows]</div>
+        <figcaption>[Caption]</figcaption>
+      </figure>
+    </section>
+
+    <!-- 3 MANUFACTURING -->
+    <section id="manufacturing">
+      <h2>3. Manufacturing and Assembly</h2>
+      <p class="takeaway">[Every key part was custom-made, and each problem led to a fix.]</p>
+
+      <h3>A. Custom-wound electromagnets</h3>
+      <p><span class="label">Constraint:</span> coils were bought separately, so I designed my own.</p>
+      <p><span class="label">Coil calculator estimate:</span> about 200 turns of 16 AWG on a 20 mm steel core per spool.</p>
+      <div class="strip">
+        <figure><div class="ph">[Photo]</div><figcaption>Machine cores</figcaption></figure>
+        <figure><div class="ph">[Photo]</div><figcaption>3D print bobbin</figcaption></figure>
+        <figure><div class="ph">[Photo]</div><figcaption>Wind copper</figcaption></figure>
+        <figure><div class="ph">[Photo]</div><figcaption>Press core in with arbor press</figcaption></figure>
+      </div>
+      <figure>
+        <div class="ph tall">[Photo: fully wound magnetic circuit]</div>
+        <figcaption>Result: strong enough in testing to confirm the design would work.</figcaption>
+      </figure>
+      <figure>
+        <button class="video" data-id="VIDEO_ID" aria-label="Play electromagnet strength demo"><span class="play"></span><span class="vlabel">[VIDEO: electromagnet strength demo]</span></button>
+        <figcaption>[Caption]</figcaption>
+      </figure>
+
+      <h3>B. Achieving a thin rotor</h3>
+      <p><span class="label">Goal:</span> turn the rotor down to 1.60 mm, thin enough to minimize air gap but still structurally sound.</p>
+      <div class="grid3">
+        <figure><div class="ph">[Photo: improvised setup 1]</div><figcaption>Improvised machining setup (no good standard way to do this)</figcaption></figure>
+        <figure><div class="ph">[Photo: improvised setup 2]</div><figcaption>[Caption]</figcaption></figure>
+        <figure><div class="ph">[Photo: chatter]</div><figcaption>Chatter on the surface</figcaption></figure>
+      </div>
+      <p class="between"><span class="label">The fix:</span> [How I solved the chatter to reach the final thickness]</p>
+      <div class="grid3">
+        <figure><div class="ph">[Photo: fixed setup 1]</div><figcaption>[Caption]</figcaption></figure>
+        <figure><div class="ph">[Photo: fixed setup 2]</div><figcaption>[Caption]</figcaption></figure>
+        <figure><div class="ph">[Photo: final rotor]</div><figcaption>Final rotor at 1.60 mm</figcaption></figure>
+      </div>
+      <p><span class="label">Outcome:</span> the aluminum had already warped, and combined with motor runout this caused a slight wobble.</p>
+
+      <h3>C. Custom tire shaft coupling</h3>
+      <p><span class="label">Goal:</span> minimize runout, which required a custom adapter for the blender motor head.</p>
+      <figure>
+        <div class="ph">[Photo + caption]</div>
+        <figcaption>[Caption]</figcaption>
+      </figure>
+      <figure>
+        <button class="video" data-id="VIDEO_ID" aria-label="Play assembly timelapse"><span class="play"></span><span class="vlabel">[VIDEO: assembly timelapse]</span></button>
+        <figcaption>[Caption]</figcaption>
+      </figure>
+    </section>
+
+    <!-- 4 TESTING -->
+    <section id="testing">
+      <h2>4. Testing</h2>
+      <figure>
+        <div class="ph tall">[Labeled photo or block diagram of setup: AC dimmer for speed control, power cord and universal motor connections, DC supply, load cell, Arduino Mega, multimeters]</div>
+        <figcaption>[Caption]</figcaption>
+      </figure>
+
+      <h3>A. Characterizing the eddy current brake</h3>
+      <h4>Test 1: Manual speed sweeps</h4>
+      <p><span class="label">What:</span> sweep speed from 0 to max at about 5 A.</p>
+      <figure>
+        <button class="video" data-id="VIDEO_ID" aria-label="Play speed sweep video"><span class="play"></span><span class="vlabel">[VIDEO: muted autoplay speed sweep]</span></button>
+        <figcaption>[Caption]</figcaption>
+      </figure>
+      <p><span class="label">Why:</span> gives brake torque as a function of coil current and rpm.</p>
+      <p><span class="label">How:</span> the load arm converts mass to torque.</p>
+      <figure>
+        <div class="ph xtall">[Load arm sketch]</div>
+        <figcaption>[Caption]</figcaption>
+      </figure>
+      <details>
+        <summary>Show example torque calculation</summary>
+        <p class="todo">[Torque = force &times; load arm distance, with force = mass &times; g. Worked example at one current and rpm: mass, arm length, resulting torque, and power dissipated.]</p>
+      </details>
+      <p><span class="label">Result:</span></p>
+      <div class="grid2">
+        <figure><div class="ph">[Brake torque graph]</div><figcaption>300 rpm outlier cluster annotated</figcaption></figure>
+        <figure><div class="ph">[Power dissipated graph]</div><figcaption>[Caption]</figcaption></figure>
+      </div>
+      <p class="takeaway">With brake torque known, I can now measure the motor itself.</p>
+
+      <h3>B. Evaluating motor performance</h3>
+      <h4>Test 2: Coast-down</h4>
+      <p><span class="label">Power balance:</span> output = power dissipated + other losses (and the torque version).</p>
+      <p>Coast-down finds the average deceleration rate, which gives the other losses (I_equiv from CAD).</p>
+      <figure>
+        <button class="video" data-id="VIDEO_ID" aria-label="Play coast-down test video"><span class="play"></span><span class="vlabel">[VIDEO: coast-down test]</span></button>
+        <figcaption>Speed control is a potentiometer, so not perfectly repeatable.</figcaption>
+      </figure>
+      <figure>
+        <div class="ph">[Chart: average deceleration = <em>value</em>]</div>
+        <figcaption>[Caption]</figcaption>
+      </figure>
+      <p><span class="label">Final equation for motor mechanical output:</span> <span class="todo">[equation]</span></p>
+      <details>
+        <summary>Show example coast-down calculation</summary>
+        <p class="todo">[Worked example: average deceleration from the coast-down chart, I_equiv from CAD, resulting other losses at one speed, then motor mechanical output.]</p>
+      </details>
+
+      <h4>Test 3: Power draw</h4>
+      <table>
+        <thead><tr><th>RPM</th><th>Current [A]</th><th>Voltage [V]</th><th>Power Draw [W]</th></tr></thead>
+        <tbody>
+          <tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
+          <tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
+          <tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
+        </tbody>
+      </table>
+      <details>
+        <summary>Show example efficiency calculation</summary>
+        <p class="todo">[Step-by-step calculation]</p>
+      </details>
+    </section>
+
+    <!-- 5 MODELLING -->
+    <section id="modelling">
+      <h2>5. Analytical Modelling</h2>
+      <p class="takeaway">A geometry- and material-based model that predicts brake torque beyond tested rpm.</p>
+      <div class="split">
+        <figure><div class="ph">[Photo: equivalent magnetic circuit]</div><figcaption>[Caption]</figcaption></figure>
+        <p>Magnetic circuit simplified, mesh current analysis gives flux, which links to eddy current density and the final equations (full derivation in Appendix A of the <a href="technical-report.pdf" target="_blank" rel="noopener">technical report</a>).</p>
+      </div>
+      <h3>A. Magnetic field comparison</h3>
+      <div class="grid2">
+        <figure><div class="ph">[Simulated vs. experimental B-field overlay]</div><figcaption>[Caption]</figcaption></figure>
+        <figure><div class="ph">[Photo of probing the electromagnets]</div><figcaption>[Caption]</figcaption></figure>
+      </div>
+      <p><span class="label">Discrepancy:</span> leakage flux and related effects.</p>
+      <h3>B. Estimated brake torque</h3>
+      <figure>
+        <div class="ph xtall">[Simulated vs. measured at 5 A, overlaid]</div>
+        <figcaption>[Percent error and reasons for the gap]</figcaption>
+      </figure>
+    </section>
+
+    <!-- 6 FUTURE -->
+    <section id="future">
+      <h2>6. Future Improvements</h2>
+      <ul>
+        <li class="todo">[Improvement tied to a problem above]</li>
+        <li class="todo">[Improvement tied to a problem above]</li>
+        <li class="todo">[Improvement tied to a problem above]</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-video" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener">Watch the YouTube video</a>
+        <a class="btn" href="technical-report.pdf" target="_blank" rel="noopener">Read the full technical report (PDF)</a>
+      </div>
+      <p>[Contact / LinkedIn]</p>
+    </section>
+
+  </main>
+</div>
+
+<script>
+// Highlight the nav link for the section currently in view
+var links = document.querySelectorAll('.nav a');
+var sections = document.querySelectorAll('main section');
+var io = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) {
+    if (e.isIntersecting) {
+      links.forEach(function (a) {
+        var on = a.getAttribute('href') === '#' + e.target.id;
+        a.classList.toggle('active', on);
+        if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+        if (on && window.innerWidth <= 860) a.scrollIntoView({ inline: 'center', block: 'nearest' });
+      });
+    }
+  });
+}, { rootMargin: '-35% 0px -60% 0px' });
+sections.forEach(function (s) { io.observe(s); });
+
+// Click-to-load YouTube videos (replace VIDEO_ID in each data-id)
+document.querySelectorAll('.video').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var id = b.getAttribute('data-id');
+    if (!id || id === 'VIDEO_ID') {
+      b.querySelector('.vlabel').textContent = 'Add your YouTube video ID to data-id to enable playback';
+      return;
+    }
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.title = b.getAttribute('aria-label') || 'Video';
+    f.allowFullscreen = true;
+    var w = document.createElement('div');
+    w.className = 'video';
+    w.style.border = '0';
+    w.appendChild(f);
+    b.replaceWith(w);
+  });
+});
+</script>
+</body>
+</html>
