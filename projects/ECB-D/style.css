@@ -70,8 +70,8 @@ h1 { font-size: 2.25rem; letter-spacing: 0.02em; margin-bottom: .5rem; }
 h2 { font-size: 1.6rem; text-decoration: underline; text-underline-offset: 6px; margin-bottom: 1rem; }
 h3 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
 h4 { font-size: 1.05rem; margin: 1.5rem 0 .4rem; }
-p { margin: 0 0 .9rem; max-width: 70ch; }
-ul { padding-left: 1.2rem; max-width: 70ch; }
+p { margin: 0 0 .9rem; }
+ul { padding-left: 1.2rem; }
 .lead { color: var(--muted); font-size: 1.2rem; }
 .label { font-weight: 600; }
 .todo { color: var(--muted); font-style: italic; }
