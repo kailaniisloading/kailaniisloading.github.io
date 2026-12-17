@@ -36,7 +36,12 @@
       <h1>EDDY CURRENT BRAKE DYNAMOMETER</h1>
       <p class="lead">Characterizing the performance of a repurposed blender motor using a custom-built eddy current brake.</p>
       <figure>
-        <img src="images/img1-sys-picture.png" alt="Eddy current brake dynamometer assembled on the test bench, showing the blender motor, rotor and electromagnet stator">
+        <!-- Click-to-play hero video: replace VIDEO_ID with your YouTube ID once it's uploaded -->
+        <button class="video" data-id="VIDEO_ID" aria-label="Play the project overview video" style="border:2px solid var(--line);">
+          <img src="images/1-system-overview.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;">
+          <span class="play"></span>
+          <span class="vlabel" style="bottom:0;padding:.6rem;background:rgba(47,47,47,.85);color:var(--text);">Watch the project video</span>
+        </button>
         <figcaption>Figure 1: The final eddy current brake dynamometer (ECB-D) assembly.</figcaption>
       </figure>
       <h3>BACKGROUND</h3>
@@ -71,7 +76,7 @@
         while using the same materials?
       </p>
       <figure>
-        <img src="images/cad-exploded-view.jpg" alt="Final CAD and exploded view with callouts for the stator assembly, rotor assembly, blender motor and custom tire shaft coupling" loading="lazy">
+        <img src="images/2-cad-exploded-view.jpg" alt="Final CAD and exploded view with callouts for the stator assembly, rotor assembly, blender motor and custom tire shaft coupling" loading="lazy">
         <figcaption>[Caption]</figcaption>
       </figure>
       <h3><em>THE CHALLENGE</em></h3>
@@ -81,10 +86,16 @@
       <p>Two E-cores facing each other. Electromagnet pole polarity adds flux.
         Steel backirons connecting the electromagets on each side.
       </p>
-      <figure>
-        <img src="images/magnetic-circuit-diagram.png" alt="Diagram of the magnetic circuit with flux arrows through the two facing E-cores" loading="lazy">
-        <figcaption>[Caption]</figcaption>
-      </figure>
+      <div class="grid2">
+        <figure>
+          <img src="images/3-magnetic-circuit-1.png" alt="Magnetic circuit with flux arrows through the two facing E-cores, view 1" loading="lazy">
+          <figcaption>[Caption]</figcaption>
+        </figure>
+        <figure>
+          <img src="images/4-magnetic-circuit-2.png" alt="Magnetic circuit with flux arrows through the two facing E-cores, view 2" loading="lazy">
+          <figcaption>[Caption]</figcaption>
+        </figure>
+      </div>
     </section>
 
     <!-- 3 MANUFACTURING -->
@@ -98,54 +109,52 @@
       <p><span class="label">Constraint:</span>Generating enough tension to wind 16AWG Cu wire. 
     Achieve as close to orthocyclic winding</p>
       <div class="strip">
-        <figure><img src="images/core-machining.jpg" alt="Steel core being machined" loading="lazy"><figcaption>Machine cores</figcaption></figure>
-        <figure><img src="images/bobbin-3d-print.jpg" alt="3D printed bobbin for the electromagnet coil" loading="lazy"><figcaption>3D print bobbin</figcaption></figure>
-        <figure><img src="images/coil-winding.jpg" alt="Copper wire being wound onto the bobbin" loading="lazy"><figcaption>Wind copper</figcaption></figure>
-        <figure><img src="images/arbor-press.jpg" alt="Core being pressed into the wound bobbin with an arbor press" loading="lazy"><figcaption>Press core in with arbor press</figcaption></figure>
+        <figure><img src="images/5-core-machining.jpg" alt="Steel core being machined" loading="lazy"><figcaption>Machine cores</figcaption></figure>
+        <figure><img src="images/6-bobbin-3d-print.jpg" alt="3D printed bobbin for the electromagnet coil" loading="lazy"><figcaption>3D print bobbin</figcaption></figure>
+        <figure><img src="images/7-coil-winding.jpg" alt="Copper wire being wound onto the bobbin" loading="lazy"><figcaption>Wind copper</figcaption></figure>
+        <figure><img src="images/8-arbor-press.jpg" alt="Core being pressed into the wound bobbin with an arbor press" loading="lazy"><figcaption>Press core in with arbor press</figcaption></figure>
       </div>
       <figure>
-        <img src="images/wound-magnetic-circuit.jpg" alt="Fully wound magnetic circuit" loading="lazy">
+        <img src="images/9-wound-magnetic-circuit.jpg" alt="Fully wound magnetic circuit" loading="lazy">
         <figcaption>Result: strong enough in testing to confirm the design would work.</figcaption>
-      </figure>
-      <figure>
-        <button class="video" data-id="VIDEO_ID" aria-label="Play electromagnet strength demo"><span class="play"></span><span class="vlabel">[VIDEO: electromagnet strength demo]</span></button>
-        <figcaption>[Caption]</figcaption>
       </figure>
 
       <h3><em>B. MACHINING A THIN ALUNMIUM ROTOR</em></h3>
       <p><span class="label">Goal:</span> turn the rotor down to 1.60 mm,
         thin enough to minimize air gap but still structurally sound.</p>
       <div class="grid3">
-        <figure><img src="images/rotor-setup-1.jpg" alt="Improvised machining setup for turning the rotor, view 1" loading="lazy"><figcaption>Improvised machining setup (no good standard way to do this)</figcaption></figure>
-        <figure><img src="images/rotor-setup-2.jpg" alt="Improvised machining setup for turning the rotor, view 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/rotor-chatter.jpg" alt="Chatter marks on the rotor surface" loading="lazy"><figcaption>Chatter on the surface</figcaption></figure>
+        <figure><img src="images/10-rotor-setup-1.jpg" alt="Improvised machining setup for turning the rotor, view 1" loading="lazy"><figcaption>Improvised machining setup (no good standard way to do this)</figcaption></figure>
+        <figure><img src="images/11-rotor-setup-2.jpg" alt="Improvised machining setup for turning the rotor, view 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/12-rotor-chatter.jpg" alt="Chatter marks on the rotor surface" loading="lazy"><figcaption>Chatter on the surface</figcaption></figure>
       </div>
       <p class="between"><span class="label">The fix:</span> [How I solved the chatter to reach the final thickness]</p>
       <div class="grid3">
-        <figure><img src="images/rotor-fix-1.jpg" alt="Modified setup used to eliminate chatter, view 1" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/rotor-fix-2.jpg" alt="Modified setup used to eliminate chatter, view 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/rotor-final.jpg" alt="Finished rotor turned down to 1.60 mm" loading="lazy"><figcaption>Final rotor at 1.60 mm</figcaption></figure>
+        <figure><img src="images/13-rotor-fix-1.jpg" alt="Modified setup used to eliminate chatter, view 1" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/14-rotor-fix-2.jpg" alt="Modified setup used to eliminate chatter, view 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/15-rotor-final.jpg" alt="Finished rotor turned down to 1.60 mm" loading="lazy"><figcaption>Final rotor at 1.60 mm</figcaption></figure>
       </div>
       <p><span class="label">Outcome:</span> the aluminum had already warped, and combined with motor runout this caused a slight wobble.</p>
 
       <h3><em>C. CUSTOM TIRE SHAFT COUPLING</em></h3>
       <p><span class="label">Goal:</span> Minimze runout; blender motor head required custom adapter.</p>
       <figure>
-        <img src="images/tire-shaft-coupling.jpg" alt="Custom tire shaft coupling adapting the blender motor head" loading="lazy">
+        <img src="images/16-tire-shaft-coupling.jpg" alt="Custom tire shaft coupling adapting the blender motor head" loading="lazy">
         <figcaption>[Caption]</figcaption>
       </figure>
        <h3><em>ASSEMBLY</em></h3>
-      <figure>
-        <button class="video" data-id="VIDEO_ID" aria-label="Play assembly timelapse"><span class="play"></span><span class="vlabel">[VIDEO: assembly timelapse]</span></button>
-        <figcaption>[Caption]</figcaption>
-      </figure>
+      <div class="grid2">
+        <figure><img src="images/17-assembly-1.jpg" alt="Assembly step 1" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/18-assembly-2.jpg" alt="Assembly step 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/19-assembly-3.jpg" alt="Assembly step 3" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/20-assembly-4.jpg" alt="Assembly step 4" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+      </div>
     </section>
 
     <!-- 4 TESTING -->
     <section id="testing">
       <h2>4. Testing</h2>
       <figure>
-        <img src="images/test-setup.jpg" alt="Test setup with AC dimmer, power cord, DC supply, load cell, Arduino Mega and multimeters labeled" loading="lazy">
+        <img src="images/21-test-setup.jpg" alt="Test setup with AC dimmer, power cord, DC supply, load cell, Arduino Mega and multimeters labeled" loading="lazy">
         <figcaption>[Caption]</figcaption>
       </figure>
 
@@ -159,7 +168,7 @@
       <p><span class="label">Why:</span> gives brake torque as a function of coil current and rpm.</p>
       <p><span class="label">How:</span> the load arm converts mass to torque.</p>
       <figure>
-        <img src="images/load-arm-sketch.png" alt="Sketch of the load arm showing the mass and arm distance used to convert mass to torque" loading="lazy">
+        <img src="images/22-load-arm-sketch.png" alt="Sketch of the load arm showing the mass and arm distance used to convert mass to torque" loading="lazy">
         <figcaption>[Caption]</figcaption>
       </figure>
       <details>
@@ -168,8 +177,8 @@
       </details>
       <p><span class="label">Result:</span></p>
       <div class="grid2">
-        <figure><img src="images/brake-torque-graph.png" alt="Graph of brake torque versus rpm and coil current, with the 300 rpm outlier cluster annotated" loading="lazy"><figcaption>300 rpm outlier cluster annotated</figcaption></figure>
-        <figure><img src="images/power-dissipated-graph.png" alt="Graph of power dissipated by the brake versus rpm" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/23-brake-torque-graph.png" alt="Graph of brake torque versus rpm and coil current, with the 300 rpm outlier cluster annotated" loading="lazy"><figcaption>300 rpm outlier cluster annotated</figcaption></figure>
+        <figure><img src="images/24-power-dissipated-graph.png" alt="Graph of power dissipated by the brake versus rpm" loading="lazy"><figcaption>[Caption]</figcaption></figure>
       </div>
       <p class="takeaway">With brake torque known, I can now measure the motor itself.</p>
 
@@ -181,10 +190,16 @@
         <button class="video" data-id="VIDEO_ID" aria-label="Play coast-down test video"><span class="play"></span><span class="vlabel">[VIDEO: coast-down test]</span></button>
         <figcaption>Speed control is a potentiometer, so not perfectly repeatable.</figcaption>
       </figure>
-      <figure>
-        <img src="images/coast-down-chart.png" alt="Coast-down chart of speed versus time with the average deceleration marked" loading="lazy">
-        <figcaption>[Caption]</figcaption>
-      </figure>
+      <table>
+        <thead><tr><th>Starting Avg. RPM</th><th> Calculated Deceleration [rad/s^2]</th></tr></thead>
+        <tbody>
+          <tr><td>[ ]</td><td>[ ]</td></tr>
+          <tr><td>[ ]</td><td>[ ]</td></tr>
+          <tr><td>[ ]</td><td>[ ]</td></tr>
+          <tr><td>[ ]</td><td>[ ]</td></tr>
+        </tbody>
+      </table>
+      <p>The average deceleration rate was _____</p>
       <p><span class="label">Final equation for motor mechanical output:</span> <span class="todo">[equation]</span></p>
       <details>
         <summary>Show example coast-down calculation</summary>
@@ -211,18 +226,22 @@
       <h2>5. Analytical Modelling</h2>
       <p class="takeaway">A geometry- and material-based model that predicts brake torque beyond tested rpm.</p>
       <div class="split">
-        <figure><img src="images/equivalent-magnetic-circuit.png" alt="Equivalent magnetic circuit used for the mesh current analysis" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/25-equivalent-magnetic-circuit.png" alt="Equivalent magnetic circuit used for the mesh current analysis" loading="lazy"><figcaption>[Caption]</figcaption></figure>
         <p>Magnetic circuit simplified, mesh current analysis gives flux, which links to eddy current density and the final equations (full derivation in Appendix A of the <a href="technical-report.pdf" target="_blank" rel="noopener">technical report</a>).</p>
+      </div>
+      <div class="grid2">
+        <figure><img src="images/26-modelling-1.png" alt="Analytical modelling figure 1" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/27-modelling-2.png" alt="Analytical modelling figure 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
       </div>
       <h3>A. Magnetic field comparison</h3>
       <div class="grid2">
-        <figure><img src="images/b-field-comparison.png" alt="Simulated versus experimental B-field overlaid on one plot" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/b-field-probing.jpg" alt="Probing the magnetic field of the electromagnets" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/28-b-field-comparison.png" alt="Simulated versus experimental B-field overlaid on one plot" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/29-b-field-probing.jpg" alt="Probing the magnetic field of the electromagnets" loading="lazy"><figcaption>[Caption]</figcaption></figure>
       </div>
       <p><span class="label">Discrepancy:</span> leakage flux and related effects.</p>
       <h3>B. Estimated brake torque</h3>
       <figure>
-        <img src="images/torque-simulated-vs-measured.png" alt="Simulated versus measured brake torque at 5 A, overlaid" loading="lazy">
+        <img src="images/30-torque-simulated-vs-measured.png" alt="Simulated versus measured brake torque at 5 A, overlaid" loading="lazy">
         <figcaption>[Percent error and reasons for the gap]</figcaption>
       </figure>
     </section>
