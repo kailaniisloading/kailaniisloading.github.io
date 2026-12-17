@@ -33,13 +33,13 @@
 
     <!-- 1 SCOPE -->
     <section id="scope">
-      <h1>Eddy Current Brake Dynamometer</h1>
-      <p class="lead">Characterizing a repurposed Ninja blender motor using a custom-built eddy current brake.</p>
+      <h1>EDDY CURRENT BRAKE DYNAMOMETER</h1>
+      <p class="lead">Characterizing the performance of a repurposed blender motor using a custom-built eddy current brake.</p>
       <figure>
         <img src="images/img1-sys-picture.png" alt="Eddy current brake dynamometer assembled on the test bench, showing the blender motor, rotor and electromagnet stator">
         <figcaption>Figure 1: The final eddy current brake dynamometer (ECB-D) assembly.</figcaption>
       </figure>
-      <h3>Background</h3>
+      <h3>BACKGROUND</h3>
       <p>A dynamometer is a device used to measure motor torque and mechanical power output
         at different rotational speeds. By applying a controlled load, a dynamometer can also be used 
         to evaluate motor behaviour, such as thermal effects, under varying operating conditions.
@@ -48,13 +48,12 @@
         magnetic field to induce eddy currents. From Lenz’s law, these eddy currents generate their own
         opposing magnetic field that produces the braking torque. 
       </p>
-      <h3>Scope and Deliverables</h3>
+      <h3>SCOPE AND DELIVERABLES</h3>
       <ol>
-        <li>Quantify the brake torque and power dissipated by the ECB.</li>
-        <li>Develop an analytical model to predict the ECB braking torque
-            as a function of current, RPM, geometry, and material properties.
+        <li>Experimentally <strong>characterize</strong> ECB braking torque and power dissipated.</li>
+        <li><strong>Model</strong> ECB braking capacity as a function of current, speed, geometry, and material properties.
         </li>
-        <li>Characterize the motor performance under specific operating conditions.</li>
+        <li><strong>Evaluate</strong> motor output power and efficiency under varying operating conditions.</li>
       </ol>
       <div class="actions">
         <a class="btn btn-video" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener">Watch the YouTube video</a>
@@ -64,16 +63,24 @@
 
     <!-- 2 FINAL DESIGN -->
     <section id="design">
-      <h2>2. Final Design</h2>
-      <p class="takeaway">A custom electromagnetic circuit built from limited, reused materials.</p>
+      <h2>2. FINAL DESIGN</h2>
+      <p>Simulations and B-field testing confirmed the
+        first design's magnetic field would never be strong enough but... I ad already 
+        purchased the materials. </p>
+      <p class="takeaway">How do I configure the coils to achieve an appreciable braking torque
+        while using the same materials?
+      </p>
       <figure>
         <img src="images/cad-exploded-view.jpg" alt="Final CAD and exploded view with callouts for the stator assembly, rotor assembly, blender motor and custom tire shaft coupling" loading="lazy">
         <figcaption>[Caption]</figcaption>
       </figure>
-      <h3>The challenge</h3>
-      <p>After the first concept, the biggest hurdle was generating enough B-field for appreciable brake torque. Materials were already purchased, so I reused leftovers to build a circuit strong enough, on a budget.</p>
-      <h3>The solution</h3>
-      <p>Two E-cores facing each other, with electromagnet polarity arranged so their flux adds.</p>
+      <h3><em>THE CHALLENGE</em></h3>
+      <p>The main concern was generating enough B-field to create an appreciable brake torque.
+        Materials were already purchased, so I reused leftovers to build a circuit strong enough, on a budget.</p>
+      <h3><em>THE SOLUTION</em></h3>
+      <p>Two E-cores facing each other. Electromagnet pole polarity adds flux.
+        Steel backirons connecting the electromagets on each side.
+      </p>
       <figure>
         <img src="images/magnetic-circuit-diagram.png" alt="Diagram of the magnetic circuit with flux arrows through the two facing E-cores" loading="lazy">
         <figcaption>[Caption]</figcaption>
@@ -82,12 +89,14 @@
 
     <!-- 3 MANUFACTURING -->
     <section id="manufacturing">
-      <h2>3. Manufacturing and Assembly</h2>
-      <p class="takeaway">[Every key part was custom-made, and each problem led to a fix.]</p>
+      <h2>3. MANUFACTURING AND ASSEMBLY</h2>
+      <p class="takeaway"> Strong B-field with hand-wound electromagets; Minimal air gap by machining a 1.60mm thick rotor;
+         Reduce runout with a custom tire saft coupling; Mounting </p>
 
-      <h3>A. Custom-wound electromagnets</h3>
-      <p><span class="label">Constraint:</span> coils were bought separately, so I designed my own.</p>
-      <p><span class="label">Coil calculator estimate:</span> about 200 turns of 16 AWG on a 20 mm steel core per spool.</p>
+      <h3><em>A. CUSTOM-WOUND ELECTROMAGNETS</em></h3>
+      <p><span class="label">Coil calculator estimate:</span> 5A max; 16AWG; 200 turns; 20.225mm diameter steel core per spool.</p>
+      <p><span class="label">Constraint:</span>Generating enough tension to wind 16AWG Cu wire. 
+    Achieve as close to orthocyclic winding</p>
       <div class="strip">
         <figure><img src="images/core-machining.jpg" alt="Steel core being machined" loading="lazy"><figcaption>Machine cores</figcaption></figure>
         <figure><img src="images/bobbin-3d-print.jpg" alt="3D printed bobbin for the electromagnet coil" loading="lazy"><figcaption>3D print bobbin</figcaption></figure>
@@ -103,8 +112,9 @@
         <figcaption>[Caption]</figcaption>
       </figure>
 
-      <h3>B. Achieving a thin rotor</h3>
-      <p><span class="label">Goal:</span> turn the rotor down to 1.60 mm, thin enough to minimize air gap but still structurally sound.</p>
+      <h3><em>B. MACHINING A THIN ALUNMIUM ROTOR</em></h3>
+      <p><span class="label">Goal:</span> turn the rotor down to 1.60 mm,
+        thin enough to minimize air gap but still structurally sound.</p>
       <div class="grid3">
         <figure><img src="images/rotor-setup-1.jpg" alt="Improvised machining setup for turning the rotor, view 1" loading="lazy"><figcaption>Improvised machining setup (no good standard way to do this)</figcaption></figure>
         <figure><img src="images/rotor-setup-2.jpg" alt="Improvised machining setup for turning the rotor, view 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
@@ -118,12 +128,13 @@
       </div>
       <p><span class="label">Outcome:</span> the aluminum had already warped, and combined with motor runout this caused a slight wobble.</p>
 
-      <h3>C. Custom tire shaft coupling</h3>
-      <p><span class="label">Goal:</span> minimize runout, which required a custom adapter for the blender motor head.</p>
+      <h3><em>C. CUSTOM TIRE SHAFT COUPLING</em></h3>
+      <p><span class="label">Goal:</span> Minimze runout; blender motor head required custom adapter.</p>
       <figure>
         <img src="images/tire-shaft-coupling.jpg" alt="Custom tire shaft coupling adapting the blender motor head" loading="lazy">
         <figcaption>[Caption]</figcaption>
       </figure>
+       <h3><em>ASSEMBLY</em></h3>
       <figure>
         <button class="video" data-id="VIDEO_ID" aria-label="Play assembly timelapse"><span class="play"></span><span class="vlabel">[VIDEO: assembly timelapse]</span></button>
         <figcaption>[Caption]</figcaption>
