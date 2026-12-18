@@ -141,10 +141,10 @@
       <div class="grid2">
         <figure>
           <img class="fit" src="images/magnetic-circuit-1.jpg" alt="Magnetic circuit with flux arrows through the two facing E-cores, view 1" loading="lazy">
-          <figcaption>Pole polarity of the final magnetic circuit.</figcaption>
+          <figcaption>One stator half; 3 cores, 1 backiron; Alternating polarity (N-S-N or S-N-S)</figcaption>
         </figure>
         <figure>
-          <img class="fit" src="images/magnetic-circuit-2.png" alt="Magnetic circuit with flux arrows through the two facing E-cores, view 2" loading="lazy">
+          <img class="fit" src="images/magnetic-circuit-2.jpg" alt="Magnetic circuit with flux arrows through the two facing E-cores, view 2" loading="lazy">
           <figcaption>Final magnetic circuit two E-core circuit with the coils
             of each "half stator" being connected by a steel backiron.  </figcaption>
         </figure>
@@ -158,9 +158,9 @@
          Reduce runout with a custom tire saft coupling; Mounting </p>
 
       <h3><em>A. CUSTOM-WOUND ELECTROMAGNETS</em></h3>
-      <p><span class="label">Coil calculator estimate:</span> 5A max; 16AWG; ~200 turns; 20.225mm diameter steel core per spool.</p>
-      <p><span class="label">Constraint:</span>Generating enough tension to wind 16AWG Cu wire. 
-    Achieve as close to orthocyclic winding</p>
+      <p><span class="label">Coil calculator estimate:</span> 5A max; 16AWG; ~200 turns; 20.225mm diameter steel core.</p>
+      <p><span class="label">Constraint:</span> Generating enough tension to wind 16AWG Cu wire. 
+    Achieve as close to orthocyclic winding (very difficult by hand).</p>
       <div class="strip">
         <figure><img src="images/core-machining-1.jpg" alt="Steel core being machined" loading="lazy"><figcaption>Machine cores</figcaption></figure>
         <figure><img src="images/core-machining-2.jpg" alt="Steel core being machined" loading="lazy"><figcaption>Machined cores final dimension</figcaption></figure>
@@ -185,9 +185,9 @@
         creating some pretty awful chatter.
       </p>
       <div class="grid3">
-        <figure><img src="images/rotor-setup-1.png" alt="Improvised machining setup for turning the rotor, view 1" loading="lazy"><figcaption>Improvised machining setup (no good standard way to do this)</figcaption></figure>
-        <figure><img src="images/rotor-setup-2.jpg" alt="Improvised machining setup for turning the rotor, view 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/rotor-chatter.jpg" alt="Chatter marks on the rotor surface" loading="lazy"><figcaption>Chatter on the surface</figcaption></figure>
+        <figure><img src="images/rotor-setup-1.png" alt="Improvised machining setup for turning the rotor, view 1" loading="lazy"><figcaption>Tailstock jamming the rotor into the chuck.</figcaption></figure>
+        <figure><img src="images/rotor-setup-2.png" alt="Improvised machining setup for turning the rotor, view 2" loading="lazy"><figcaption>Facing the second side; Rotor deflecting when approaching ~2mm.</figcaption></figure>
+        <figure><img src="images/rotor-chatter.png" alt="Chatter marks on the rotor surface" loading="lazy"><figcaption>Bad chatter on the surface.</figcaption></figure>
       </div>
       <p class="between"><span class="label">The fix:</span> My campus machine shop had a 
         large piece of leftover aluminum. I used a boring bar to machine a cavity that would 
@@ -199,24 +199,31 @@
         potentially due to residual stresses released during machining or heat buildup.
       </p>
       <div class="grid3">
-        <figure><img src="images/rotor-fix-1.jpg" alt="Modified setup used to eliminate chatter, view 1" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/rotor-fix-2.jpg" alt="Modified setup used to eliminate chatter, view 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/rotor-final.jpg" alt="Finished rotor turned down to 1.60 mm" loading="lazy"><figcaption>Final rotor at 1.60 mm</figcaption></figure>
+        <figure><img src="images/rotor-fix-1.png" alt="Modified setup used to eliminate chatter, view 1" loading="lazy"><figcaption>Machining the cavity to seat the rotor.</figcaption></figure>
+        <figure><img src="images/rotor-fix-2.png" alt="Modified setup used to eliminate chatter, view 2" loading="lazy"><figcaption>Seat the shoulder of the rotor in the new jig. Provides support during 2nd facing operation.</figcaption></figure>
+        <figure><img src="images/rotor-fix-3.jpg" alt="Finished rotor turned down to 1.60 mm" loading="lazy"><figcaption>Final rotor at 1.60 mm; Minimal chatter.</figcaption></figure>
       </div>
-      <p><span class="label">Outcome:</span> the aluminum had already warped, and combined with motor runout this caused a slight wobble.</p>
+      <p><span class="label">Outcome:</span> I was able to achieve a final dimension of 1.60mm. But, the 
+        warped aluminum and the runout of the blender motor caused a "wobble" as the assembly spun.
+        A comfortable air gap with no "stator-rotor" contact was 5.5mm.
+      </p>
 
       <h3><em>C. CUSTOM TIRE SHAFT COUPLING</em></h3>
       <p><span class="label">Goal:</span> Minimze runout; blender motor head required custom adapter.</p>
       <figure>
-        <img src="images/tire-shaft-coupling.jpg" alt="Custom tire shaft coupling adapting the blender motor head" loading="lazy">
-        <figcaption>[Caption]</figcaption>
+        <img src="images/tire-shaft-coupling.png" alt="Custom tire shaft coupling adapting the blender motor head" loading="lazy">
+        <figcaption>Custom tire shaft coupling (flexible) to minimize vibrations due to runout. </figcaption>
       </figure>
+      <p>I used TPU for the tire, pausing the 3D-print part way to insert PLA supports.
+        The custom flanges clamp onto the front of the motor and act as an adapter.</p>
+
        <h3><em>ASSEMBLY</em></h3>
       <div class="grid2">
-        <figure><img src="images/assembly-1.jpg" alt="Assembly step 1" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/assembly-2.jpg" alt="Assembly step 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/assembly-3.jpg" alt="Assembly step 3" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/assembly-4.jpg" alt="Assembly step 4" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img src="images/assembly-1.jpg" alt="Assembly step 1" loading="lazy"><figcaption>Soldering all 6 coils in series.</figcaption></figure>
+        <figure><img src="images/assembly-2.png" alt="Assembly step 2" loading="lazy"><figcaption>Building the rotor assembly.</figcaption></figure>
+        <figure><img src="images/assembly-3.png" alt="Assembly step 3" loading="lazy"><figcaption>Sliding the components onto the shaft:
+            bearing mount 1, stator half 1, rotor assembly, stator half 2, bearing mount 2.</figcaption></figure>
+        <figure><img src="images/assembly-4.png" alt="Assembly step 4" loading="lazy"><figcaption>Using spacers to gap stator distance from rotor assembly.</figcaption></figure>
       </div>
     </section>
 
@@ -228,8 +235,8 @@
         <figcaption>[Caption]</figcaption>
       </figure>
 
-      <h3>A. Characterizing the eddy current brake</h3>
-      <h4>Test 1: Manual speed sweeps</h4>
+      <h3><em>A. CHARACTERIZING THE EDDY CURRENT BRAKE</em></h3>
+      <h4><em>Test 1: Manual speed sweeps</em></h4>
       <p><span class="label">What:</span> sweep speed from 0 to max at about 5 A.</p>
       <figure>
         <button class="video" data-id="VIDEO_ID" aria-label="Play speed sweep video"><span class="play"></span><span class="vlabel">[VIDEO: muted autoplay speed sweep]</span></button>
@@ -252,8 +259,8 @@
       </div>
       <p class="takeaway">With brake torque known, I can now measure the motor itself.</p>
 
-      <h3>B. Evaluating motor performance</h3>
-      <h4>Test 2: Coast-down</h4>
+      <h3><em>B. EVALUATING MOTOR PERFORMANCE</em></h3>
+      <h4><em>Test 2: Coast-down</em></h4>
       <p><span class="label">Power balance:</span> output = power dissipated + other losses (and the torque version).</p>
       <p>Coast-down finds the average deceleration rate, which gives the other losses (I_equiv from CAD).</p>
       <figure>
@@ -276,7 +283,7 @@
         <p class="todo">[Worked example: average deceleration from the coast-down chart, I_equiv from CAD, resulting other losses at one speed, then motor mechanical output.]</p>
       </details>
 
-      <h4>Test 3: Power draw</h4>
+      <h4><em>Test 3: Power Draw</em></h4>
       <table>
         <thead><tr><th>RPM</th><th>Current [A]</th><th>Voltage [V]</th><th>Power Draw [W]</th></tr></thead>
         <tbody>
