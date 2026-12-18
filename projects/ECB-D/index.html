@@ -133,7 +133,7 @@
       </figure>
       <h3><em>THE CHALLENGE</em></h3>
       <p>The main concern was generating a strong enough B-field to create an appreciable brake torque.
-        Materials were already purchased, so I reused leftovers to build a circuit strong enough, on a budget.</p>
+        Materials were already purchased, so I reused the leftovers to build a magnetic circuit strong enough.</p>
       <h3><em>THE SOLUTION</em></h3>
       <p>Two E-cores facing each other. Electromagnet pole polarity adds flux.
         Steel backirons connecting the electromagets on each side.
@@ -158,7 +158,7 @@
          Reduce runout with a custom tire saft coupling; Mounting </p>
 
       <h3><em>A. CUSTOM-WOUND ELECTROMAGNETS</em></h3>
-      <p><span class="label">Coil calculator estimate:</span> 5A max; 16AWG; 200 turns; 20.225mm diameter steel core per spool.</p>
+      <p><span class="label">Coil calculator estimate:</span> 5A max; 16AWG; ~200 turns; 20.225mm diameter steel core per spool.</p>
       <p><span class="label">Constraint:</span>Generating enough tension to wind 16AWG Cu wire. 
     Achieve as close to orthocyclic winding</p>
       <div class="strip">
@@ -169,18 +169,35 @@
       </div>
       <figure>
         <img src="images/wound-magnetic-circuit.jpg" alt="Fully wound magnetic circuit" loading="lazy">
-        <figcaption>Result: strong enough in testing to confirm the design would work.</figcaption>
+        <figcaption>Assembled, unsoldered stator halves. Contains a 1/8" backiron on each stator half.</figcaption>
       </figure>
 
       <h3><em>B. MACHINING A THIN ALUMINUM ROTOR</em></h3>
-      <p><span class="label">Goal:</span> turn the rotor down to 1.60 mm,
-        thin enough to minimize air gap but still structurally sound.</p>
+      <p><span class="label">Goal:</span> Bring rotor to a thickness of 1.60 mm 
+        (thin enough to minimize air gap while remaining structurally sound).</p>
+      <p>The rotors were intially waterjetted from a 3/8" piece of aluminumsheet metal. So, when I needed
+        to make it thinner, there was <strong>no shoulder for the chuck to hold onto.</strong>  
+      </p>
+      <p>I shoved tailstock through the rotor bore to jam it against the chuck, avoiding the need to machine a
+        mounting flange. After facing one side
+        of the rotor to size, creating a shoulder, I flipped it to take material off from the other side.
+        However, as the thickness approached ~2mm, the piece started to deflect with each cut, 
+        creating some pretty awful chatter.
+      </p>
       <div class="grid3">
-        <figure><img src="images/rotor-setup-1.jpg" alt="Improvised machining setup for turning the rotor, view 1" loading="lazy"><figcaption>Improvised machining setup (no good standard way to do this)</figcaption></figure>
+        <figure><img src="images/rotor-setup-1.png" alt="Improvised machining setup for turning the rotor, view 1" loading="lazy"><figcaption>Improvised machining setup (no good standard way to do this)</figcaption></figure>
         <figure><img src="images/rotor-setup-2.jpg" alt="Improvised machining setup for turning the rotor, view 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
         <figure><img src="images/rotor-chatter.jpg" alt="Chatter marks on the rotor surface" loading="lazy"><figcaption>Chatter on the surface</figcaption></figure>
       </div>
-      <p class="between"><span class="label">The fix:</span> [How I solved the chatter to reach the final thickness]</p>
+      <p class="between"><span class="label">The fix:</span> My campus machine shop had a 
+        large piece of leftover aluminum. I used a boring bar to machine a cavity that would 
+        seat the shoulder created during the initial facing operation. I also switched to a 
+        sharper cutting tool to minimize cutting forces and reduce material deflection.
+
+        Seating the rotor against the machined shoulder provided additional support while facing 
+        the second side down to 1.60 mm. This helped reduce deflection, but I still encountered warping, 
+        potentially due to residual stresses released during machining or heat buildup.
+      </p>
       <div class="grid3">
         <figure><img src="images/rotor-fix-1.jpg" alt="Modified setup used to eliminate chatter, view 1" loading="lazy"><figcaption>[Caption]</figcaption></figure>
         <figure><img src="images/rotor-fix-2.jpg" alt="Modified setup used to eliminate chatter, view 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
