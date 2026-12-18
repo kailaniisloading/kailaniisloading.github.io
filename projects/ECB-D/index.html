@@ -127,17 +127,17 @@
           if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
         })();
       </script>
+      <h3><em>THE CHALLENGE</em></h3>
+      <p>Generate a strong enough B-field to create an appreciable brake torque;
+        Materials were already purchased, must reuse the leftovers for the final design.</p>
+      <h3><em>THE SOLUTION</em></h3>
+      <p>Two E-cores facing each other; Electromagnet pole polarity adds flux;
+        Steel backirons connecting the electromagets on each side;
+      </p>
       <figure>
         <img src="images/cad-view.png" alt="Final CAD" loading="lazy">
         <figcaption>Final design full CAD assembly with bearing mounts, stator assembly, load arm, load cell, rotor assembly, tire shaft coupling, motor mounts and motor.</figcaption>
       </figure>
-      <h3><em>THE CHALLENGE</em></h3>
-      <p>The main concern was generating a strong enough B-field to create an appreciable brake torque.
-        Materials were already purchased, so I reused the leftovers to build a magnetic circuit strong enough.</p>
-      <h3><em>THE SOLUTION</em></h3>
-      <p>Two E-cores facing each other. Electromagnet pole polarity adds flux.
-        Steel backirons connecting the electromagets on each side.
-      </p>
       <div class="grid2">
         <figure>
           <img class="fit" src="images/magnetic-circuit-1.jpg" alt="Magnetic circuit with flux arrows through the two facing E-cores, view 1" loading="lazy">
@@ -154,12 +154,12 @@
     <!-- 3 MANUFACTURING -->
     <section id="manufacturing">
       <h2>3. MANUFACTURING AND ASSEMBLY</h2>
-      <p class="takeaway"> Strong B-field with hand-wound electromagets; Minimal air gap by machining a 1.60mm thick rotor;
-         Reduce runout with a custom tire saft coupling; Mounting </p>
+      <p class="takeaway"> Hand-wound electromagets; Minimal air gap by machining a 1.60mm thick rotor;
+         Reduce runout with a custom tire shaft coupling; Mounting; </p>
 
       <h3><em>A. CUSTOM-WOUND ELECTROMAGNETS</em></h3>
       <p><span class="label">Coil calculator estimate:</span> 5A max; 16AWG; ~200 turns; 20.225mm diameter steel core.</p>
-      <p><span class="label">Constraint:</span> Generating enough tension to wind 16AWG Cu wire. 
+      <p><span class="label">Constraint:</span> Generating enough tension to wind 16AWG enameled copper wire. 
     Achieve as close to orthocyclic winding (very difficult by hand).</p>
       <div class="strip">
         <figure><img src="images/core-machining-1.jpg" alt="Steel core being machined" loading="lazy"><figcaption>Machine cores</figcaption></figure>
@@ -178,9 +178,9 @@
       <p>The rotors were intially waterjetted from a 3/8" piece of aluminumsheet metal. So, when I needed
         to make it thinner, there was <strong>no shoulder for the chuck to hold onto.</strong>  
       </p>
-      <p>I shoved tailstock through the rotor bore to jam it against the chuck, avoiding the need to machine a
+      <p>Therefore, I shoved tailstock through the rotor bore to jam it against the chuck, avoiding the need to machine a
         mounting flange. After facing one side
-        of the rotor to size, creating a shoulder, I flipped it to take material off from the other side.
+        of the rotor to size, a shoulder was formed. I then flipped it to take material off from the other side.
         However, as the thickness approached ~2mm, the piece started to deflect with each cut, 
         creating some pretty awful chatter.
       </p>
@@ -200,7 +200,7 @@
       </p>
       <div class="grid3">
         <figure><img src="images/rotor-fix-1.png" alt="Modified setup used to eliminate chatter, view 1" loading="lazy"><figcaption>Machining the cavity to seat the rotor.</figcaption></figure>
-        <figure><img src="images/rotor-fix-2.png" alt="Modified setup used to eliminate chatter, view 2" loading="lazy"><figcaption>Seat the shoulder of the rotor in the new jig. Provides support during 2nd facing operation.</figcaption></figure>
+        <figure><img src="images/rotor-fix-2.png" alt="Modified setup used to eliminate chatter, view 2" loading="lazy"><figcaption>Seat the shoulder of the rotor in the new jig; Provides support during 2nd facing operation;</figcaption></figure>
         <figure><img src="images/rotor-fix-3.jpg" alt="Finished rotor turned down to 1.60 mm" loading="lazy"><figcaption>Final rotor at 1.60 mm; Minimal chatter.</figcaption></figure>
       </div>
       <p><span class="label">Outcome:</span> I was able to achieve a final dimension of 1.60mm. But, the 
@@ -209,7 +209,7 @@
       </p>
 
       <h3><em>C. CUSTOM TIRE SHAFT COUPLING</em></h3>
-      <p><span class="label">Goal:</span> Minimze runout; blender motor head required custom adapter.</p>
+      <p><span class="label">Goal:</span> Minimize runout; Blender motor head required custom adapter;</p>
       <figure>
         <img src="images/tire-shaft-coupling.png" alt="Custom tire shaft coupling adapting the blender motor head" loading="lazy">
         <figcaption>Custom tire shaft coupling (flexible) to minimize vibrations due to runout. </figcaption>
@@ -439,6 +439,12 @@
             The model overestimates the brake torque produced by the ECB.
         </figcaption>
       </figure>
+      <p>Potential sources of discrepancy between the analytical and experimental results include:</p>
+        <ul>
+            <li><strong>Overestimation of eddy current density (J<sub>e</sub>):</strong> The model neglects resistive losses along the eddy current return paths, potentially overestimating the current density.</li>
+            <li><strong>Amplification of current density error:</strong> Since braking torque is proportional to the square of current density, even small overestimations can produce larger errors in predicted torque.</li>
+            <li><strong>Pole face positioning:</strong> Positioning the pole faces near the rotor's outer edge maximizes the torque-producing moment arm but constrains the eddy current return paths to a smaller cross-sectional area. This increases electrical resistance and associated losses, potentially reducing the actual braking torque.</li>
+        </ul>
     </section>
 
     <!-- 6 FUTURE -->
