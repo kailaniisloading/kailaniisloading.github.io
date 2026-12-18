@@ -162,6 +162,12 @@ h3 {
   text-underline-offset: 4px;
 }
 
+.project .date {
+  margin: 0.25rem 0 0;
+  text-align: center;
+  color: var(--muted);
+}
+
 /* ---------- Smaller screens ---------- */
 @media (max-width: 800px) {
   .project-grid {
