@@ -251,106 +251,210 @@
         </ul>
 
       <h3><em>A. CHARACTERIZING THE EDDY CURRENT BRAKE</em></h3>
-      <h4><em>Test 1: Manual speed sweeps</em></h4>
-      <p><span class="label">What:</span> sweep speed from 0 to max at about 5 A.</p>
+      <h4><em>Test 1: Manual Speed Sweeps (0-600RPM) @ 1-5A into the ECB</em></h4>
+      <p><span class="label">What:</span> Speed sweeps from 0-600RPM at 1A, 2A, 3A, 4A, and 5A into the ECB.</p>
+      <p><span class="label">Why:</span> Capture the relationship between the braking 
+        torque produced by the ECB as a function of RPM and coil current.</p>
+      <p><span class="label">How:</span> When the ECB is energized, it generates a braking torque on the rotor.
+         Because the stator is free to rotate about the shaft, 
+         an equal and opposite reaction torque acts on the stator, causing it to rotate. 
+         The stator's load arm transfers this reaction force to the load cell, which measures the 
+         resulting force as an equivalent mass.</p>
       <figure>
-        <button class="video" data-id="oxe9hDTUu9Y" aria-label="Play speed sweep video"><span class="play"></span><span class="vlabel">[VIDEO: muted autoplay speed sweep]</span></button>
-        <figcaption>[Caption]</figcaption>
+        <img class="fit" src="images/load-arm.png" alt="Sketch of the load arm showing the mass and arm distance used to convert mass to torque" loading="lazy">
+        <figcaption>The moment arm: the distance from the centre of the shaft to the point of contact on the load cell is ~145mm.</figcaption>
       </figure>
-      <p><span class="label">Why:</span> gives brake torque as a function of coil current and rpm.</p>
-      <p><span class="label">How:</span> the load arm converts mass to torque.</p>
-      <figure>
-        <img class="fit" src="images/load-arm-sketch.png" alt="Sketch of the load arm showing the mass and arm distance used to convert mass to torque" loading="lazy">
-        <figcaption>[Caption]</figcaption>
-      </figure>
-      <details>
-        <summary>Show example torque calculation</summary>
-        <p class="todo">[Torque = force &times; load arm distance, with force = mass &times; g. Worked example at one current and rpm: mass, arm length, resulting torque, and power dissipated.]</p>
-      </details>
+    <details>
+    <summary>EX: CALCULATING BRAKE TORQUE APPLIED BY THE ECB FROM THE MASS MEASURED BY THE LOAD CELL.</summary>
+        <p>The load cell measures the reaction force as an equivalent mass.
+        Using the known load arm distance of 0.145 m, the braking torque is:</p>
+        <p style="text-align:center;"><em>ECB Braking Torque [Nm] = Force [N] × Distance [m]</em></p>
+        <p style="text-align:center;"><em>Force = Measured Mass [kg] × 9.81 [m/s^2]</em></p>
+        <p>The power dissipated by the ECB can be solved by:</p>
+        <p style="text-align:center;"><em>Power Dissipated [W] = ECB Brake Torque [Nm] &times; &omega; [rad/s]</em></p>
+    </details>
       <p><span class="label">Result:</span></p>
       <div class="grid2">
-        <figure><img class="fit" src="images/brake-torque-graph.png" alt="Graph of brake torque versus rpm and coil current, with the 300 rpm outlier cluster annotated" loading="lazy"><figcaption>300 rpm outlier cluster annotated</figcaption></figure>
-        <figure><img class="fit" src="images/power-dissipated-graph.png" alt="Graph of power dissipated by the brake versus rpm" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img class="fit" src="images/exp-brake-torque-graph.jpg" alt="Graph of brake torque versus rpm and coil current, with the 300 rpm outlier cluster annotated" loading="lazy"><figcaption>Experimenal ECB Brake Torque [Nm] as a function of RPM and coil current [A]</figcaption></figure>
+        <figure><img class="fit" src="images/exp-power-dissipated-graph.jpg" alt="Graph of power dissipated by the brake versus rpm" loading="lazy"><figcaption>Experimental Power Dissipated [W] by the ECB as a function of RPM and coil current [A]</figcaption></figure>
       </div>
-      <p class="takeaway">With brake torque known, I can now measure the motor itself.</p>
+      <p class="takeaway">With the ECB's braking torque quantified, 
+        it can now serve as the dynamometer, allowing me to characterize the motor's performance 
+        (ie. mechanical power output and efficiency) across different operating points.
+      </p>
 
       <h3><em>B. EVALUATING MOTOR PERFORMANCE</em></h3>
-      <h4><em>Test 2: Coast-down</em></h4>
-      <p><span class="label">Power balance:</span> output = power dissipated + other losses (and the torque version).</p>
-      <p>Coast-down finds the average deceleration rate, which gives the other losses (I_equiv from CAD).</p>
-      <figure>
-        <button class="video" data-id="VIDEO_ID" aria-label="Play coast-down test video"><span class="play"></span><span class="vlabel">[VIDEO: coast-down test]</span></button>
-        <figcaption>Speed control is a potentiometer, so not perfectly repeatable.</figcaption>
-      </figure>
-      <table>
-        <thead><tr><th>Starting Avg. RPM</th><th> Calculated Deceleration [rad/s^2]</th></tr></thead>
-        <tbody>
-          <tr><td>[ ]</td><td>[ ]</td></tr>
-          <tr><td>[ ]</td><td>[ ]</td></tr>
-          <tr><td>[ ]</td><td>[ ]</td></tr>
-          <tr><td>[ ]</td><td>[ ]</td></tr>
-        </tbody>
-      </table>
-      <p>The average deceleration rate was _____</p>
-      <p><span class="label">Final equation for motor mechanical output:</span> <span class="todo">[equation]</span></p>
-      <details>
-        <summary>Show example coast-down calculation</summary>
-        <p class="todo">[Worked example: average deceleration from the coast-down chart, I_equiv from CAD, resulting other losses at one speed, then motor mechanical output.]</p>
-      </details>
+        <h4><em>Test 2: Coast-down</em></h4>
 
-      <h4><em>Test 3: Power Draw</em></h4>
-      <table>
-        <thead><tr><th>RPM</th><th>Current [A]</th><th>Voltage [V]</th><th>Power Draw [W]</th></tr></thead>
+        <p><span class="label">Power balance:</span> Motor mechanical power output is dissipated through the ECB and other mechanical losses. In torque terms,</p>
+        <p style="text-align:center;"><em>T<sub>motor</sub> = T<sub>ECB</sub> + T<sub>losses</sub></em></p>
+
+        <p><span class="label">What:</span> Bring the motor to a steady-state RPM, cut power, and record the time it takes to stop.</p>
+        <p><span class="label">Why:</span> Characterize the motor's inherent mechanical losses to be able
+            to estimate the motor's overall mechanical output power.</p>
+
+        <table>
+        <thead>
+            <tr>
+            <th>Starting Average RPM</th>
+            <th>Calculated Average Deceleration [rad/s²]</th>
+            </tr>
+        </thead>
         <tbody>
-          <tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
-          <tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
-          <tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
+            <tr><td>570</td><td>165.53</td></tr>
+            <tr><td>400</td><td>166.30</td></tr>
+            <tr><td>300</td><td>125.44</td></tr>
+            <tr><td>200</td><td>206.95</td></tr>
+            <tr><td><strong>Average</strong></td><td><strong>166.06</strong></td></tr>
         </tbody>
-      </table>
-      <details>
-        <summary>Show example efficiency calculation</summary>
-        <p class="todo">[Step-by-step calculation]</p>
-      </details>
-    </section>
+        </table>
+
+        <p>The average deceleration rate was <strong>166.06 rad/s²</strong>.</p>
+
+        <details>
+        <summary>EX: ESTIMATING MECHANICAL LOSSES FROM THE COAST-DOWN TEST</summary>
+
+        <p>The equivalent rotational inertia of the motor and dynamometer assembly is calculated by reflecting the motor rotor inertia through the gearbox and adding the remaining component inertias.</p>
+
+        <p style="text-align:center;"><em>I<sub>equiv</sub> = N² × I<sub>motor,rotor</sub> + I<sub>gearbox</sub> + I<sub>Al,rotor-assembly</sub> + I<sub>shaft</sub></em></p>
+
+        <p>Where the gearbox speed ratio is N = 5. The motor rotor inertia is multiplied by N² because the rotational speed is measured at the gearbox output shaft.</p>
+
+        <p style="text-align:center;"><em>I<sub>equiv</sub> = 5²(1.576 × 10⁻⁴) + 3 × 10⁻⁷ + 1.11 × 10⁻³ + 7.65 × 10⁻⁵</em></p>
+
+        <p style="text-align:center;"><strong>I<sub>equiv</sub> = 5.13 × 10⁻³ kg·m²</strong></p>
+
+        <p>Using the average deceleration measured during the coast-down test, the average torque associated with mechanical losses can be estimated using:</p>
+
+        <p style="text-align:center;"><em>T<sub>loss,avg</sub> = I<sub>equiv</sub> × α<sub>decel,avg</sub></em></p>
+
+        <p style="text-align:center;"><em>T<sub>loss,avg</sub> = (5.13 × 10⁻³)(166.06)</em></p>
+
+        <p style="text-align:center;"><strong>T<sub>loss,avg</sub> = 0.85 N·m</strong></p>
+
+        <p>The mechanical power losses can then be estimated at any rotational speed using:</p>
+
+        <p style="text-align:center;"><em>P<sub>loss</sub> = T<sub>loss,avg</sub> × ω</em></p>
+
+        <p style="text-align:center;"><strong>P<sub>loss</sub> = 0.85ω</strong></p>
+
+        <p>For example, at 400 RPM:</p>
+
+        <p style="text-align:center;"><em>ω = 400 × 2π / 60 = 41.89 rad/s</em></p>
+
+        <p style="text-align:center;"><em>P<sub>loss</sub> = 0.85 × 41.89</em></p>
+
+        <p style="text-align:center;"><strong>P<sub>loss</sub> = 35.61 W</strong></p>
+
+        <p>The estimated motor mechanical output power is therefore the sum of the power 
+            dissipated by the ECB and the additional mechanical losses:</p>
+
+        <p style="text-align:center;"><em>P<sub>out</sub> = P<sub>diss,ECB</sub> + P<sub>loss</sub></em></p>
+
+        <p style="text-align:center;"><strong>P<sub>out</sub> = P<sub>diss,ECB</sub> + 0.85ω</strong></p>
+        </details>
+
+        <h4><em>Test 3: Power Draw</em></h4>
+
+        <table>
+        <thead>
+            <tr>
+            <th>RPM</th>
+            <th>Voltage [V]</th>
+            <th>Current Draw [A]</th>
+            <th>Power Draw [W]</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>100</td><td>30</td><td>2.0</td><td>60.00</td></tr>
+            <tr><td>180</td><td>34</td><td>2.4</td><td>81.60</td></tr>
+            <tr><td>400</td><td>38.9</td><td>2.9</td><td>112.81</td></tr>
+        </tbody>
+        </table>
+
+        <details>
+        <summary>EX: CALCULATING EXPERIMENTAL MOTOR EFFICIENCY</summary>
+
+        <p>The experimental motor efficiency is determined by dividing the 
+            estimated mechanical output power by the electrical input power.</p>
+
+        <p style="text-align:center;"><em>η<sub>experimental</sub> = P<sub>out</sub> / P<sub>in</sub></em></p>
+
+        <p>Substituting the estimated mechanical output power:</p>
+
+        <p style="text-align:center;"><em>η<sub>experimental</sub> = (P<sub>diss,ECB</sub> + 0.85ω) / P<sub>in</sub></em></p>
+
+        <p>For example, at 400 RPM and a 5 A ECB coil current, the experimentally measured ECB power dissipation was 15.3W, 
+            while the motor electrical input power was 112.81W.</p>
+
+        <p>First, convert the rotational speed to angular velocity:</p>
+
+        <p style="text-align:center;"><em>ω = 400 × 2π / 60 = 41.89 rad/s</em></p>
+
+        <p>Calculate the estimated mechanical output power:</p>
+
+        <p style="text-align:center;"><em>P<sub>out</sub> = 15.3 + (0.85 × 41.89)</em></p>
+
+        <p style="text-align:center;"><strong>P<sub>out</sub> = 50.91W</strong></p>
+
+        <p>Finally, calculate the experimental motor efficiency:</p>
+
+        <p style="text-align:center;"><em>η<sub>experimental</sub> = 50.91 / 112.81</em></p>
+
+        <p style="text-align:center;"><strong>η<sub>experimental</sub> = 45.1%</strong></p>
+        </details>
+
+        </section>
 
     <!-- 5 MODELLING -->
     <section id="modelling">
       <h2>5. Analytical Modelling</h2>
-      <p class="takeaway">A geometry- and material-based model that predicts brake torque beyond tested rpm.</p>
+      <p class="takeaway">Using the equivalent magnetic circuit to predict braking torque as a function of: 
+        RPM, coil current, geometric- and material properties. 
+      </p>
       <div class="split">
-        <figure><img class="fit" src="images/equivalent-magnetic-circuit.png" alt="Equivalent magnetic circuit used for the mesh current analysis" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <p>Magnetic circuit simplified, mesh current analysis gives flux, which links to eddy current density and the final equations (full derivation in Appendix A of the <a href="technical-report.pdf" target="_blank" rel="noopener">technical report</a>).</p>
+        <figure><img class="fit" src="images/equivalent-magnetic-circuit.jpg" alt="Equivalent magnetic circuit used for the mesh current analysis" loading="lazy"><figcaption>Final design equivalent magetic circuit.</figcaption></figure>
+        <p>Simplify the magnet circuit; Model ECB braking force as an "anti-magnetic force" that opposes the MMF of the coils;
+             Use mesh current analysis to solve for flux; Correlate eddy current density to B-field;
+             Power dissipated is a function of the square of eddy current density.
+            Full derivation in Appendix B of my paper: 
+            (<a href="technical-report.pdf" target="_blank" rel="noopener">
+                The Iterative Design, Analytical Modelling, and Experimental Evaluation of a Prototype Eddy Current Brake Dynamometer</a>).</p>
       </div>
       <div class="grid2">
-        <figure><img class="fit" src="images/modelling-1.png" alt="Analytical modelling figure 1" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img class="fit" src="images/modelling-2.png" alt="Analytical modelling figure 2" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img class="fit" src="images/modelling-1.png" alt="Analytical modelling low rpm brake torque" loading="lazy"><figcaption>Predicted ECB brake torque from 0-600RPM</figcaption></figure>
+        <figure><img class="fit" src="images/modelling-2.png" alt="Analytical modelling high rpm brake torque" loading="lazy"><figcaption>Predicted ECB brake torque at higher RPMs</figcaption></figure>
       </div>
       <h3>A. Magnetic field comparison</h3>
       <div class="grid2">
-        <figure><img class="fit" src="images/b-field-comparison.png" alt="Simulated versus experimental B-field overlaid on one plot" loading="lazy"><figcaption>[Caption]</figcaption></figure>
-        <figure><img src="images/b-field-probing.jpg" alt="Probing the magnetic field of the electromagnets" loading="lazy"><figcaption>[Caption]</figcaption></figure>
+        <figure><img class="fit" src="images/b-field-comparison.png" alt="Simulated versus experimental B-field overlaid on one plot" loading="lazy"><figcaption>Predicted vs. Experimental magnetic flux densities.</figcaption></figure>
+        <figure><img src="images/b-field-probing.png" alt="Probing the magnetic field of the electromagnets" loading="lazy"><figcaption>Using a B-field probe to measure the magnetic flux density of the middle "pole pair"</figcaption></figure>
       </div>
-      <p><span class="label">Discrepancy:</span> leakage flux and related effects.</p>
+      <p>The predicated and experimental magnetic flux densities show strong agreement.</p>
+      <p><span class="label">Potential Causes of the Discrepencies:</span> Model did not account for leakage flux or the radial reluctance paths. </p>
       <h3>B. Estimated brake torque</h3>
       <figure>
         <img class="fit" src="images/torque-simulated-vs-measured.png" alt="Simulated versus measured brake torque at 5 A, overlaid" loading="lazy">
-        <figcaption>[Percent error and reasons for the gap]</figcaption>
+        <figcaption>Comparing the brake torque predicted by the analytical model to the experimental data (@5A ECB). 
+            The model overestimates the brake torque produced by the ECB.
+        </figcaption>
       </figure>
     </section>
 
     <!-- 6 FUTURE -->
     <section id="future">
       <h2>6. Future Improvements</h2>
-      <ul>
-        <li class="todo">[Improvement tied to a problem above]</li>
-        <li class="todo">[Improvement tied to a problem above]</li>
-        <li class="todo">[Improvement tied to a problem above]</li>
-      </ul>
+        <ul>
+        <li>Investigate using a ferromagnetic steel rotor to increase braking torque through additional magnetic hysteresis losses, alongside eddy current losses.</li>
+        <li>Upgrade instrumentation to higher-resolution, more reliable sensors. In particular, replace the IR tachometer, whose 50 ms debounce time limits the measurable speed to 600 RPM.</li>
+        <li>Incorporate thermal modelling into the analytical model to account for temperature-dependent electrical resistivity and changes in coil performance during operation.</li>
+        <li>Implement closed-loop motor speed control to automate speed sweeps and enable more consistent, controlled dynamometer testing.</li>
+        </ul>
       <div class="actions">
         <a class="btn btn-video" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener">Watch the YouTube video</a>
         <a class="btn" href="technical-report.pdf" target="_blank" rel="noopener">Read the full technical report (PDF)</a>
       </div>
-      <p>[Contact / LinkedIn]</p>
+      <p>[Contact (Instagram and Youtube): @kailaniisloading]</p>
     </section>
 
   </main>
