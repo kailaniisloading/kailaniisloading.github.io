@@ -231,17 +231,39 @@
     <section id="testing">
       <h2>4. Testing</h2>
       <figure>
-        <img src="images/test-setup.jpg" alt="Test setup with AC dimmer, power cord, DC supply, load cell, Arduino Mega and multimeters labeled" loading="lazy">
-        <figcaption>[Caption]</figcaption>
+        <img src="images/test-setup.png" alt="Test setup with AC dimmer, power cord, DC supply, load cell, Arduino Mega and multimeters labeled" loading="lazy">
+        <figcaption>Test setup diagram (the final benchtop dynamometer).</figcaption>
       </figure>
+      <p><em>Measurement Equipment:</em></p>
+        <ul>
+            <li>Multimeter (Voltage): Measuring motor output voltage; Probes 'OUT LIVE' and 'OUT NEUTRAL';</li>
+            <li>Clamp Multimeter (Current): Measures motor current draw;</li>
+            <li>IR tachometer: Measures up to 600RPM (had to set a high debouncing time of 0.05, looks at 2 pulses per rev); Interrupt based;</li>
+            <li>Load Cell + Amplifier (HX711): Returns reaction torque as mass; HX711 samples at 10Hz;</li>
+       </ul>
+
+       <p>All data was recorded using the Excel Data Streamer.</p>
+
+        <p><em>Power:</em></p>
+        <ul>
+            <li>DC Power Supply (30V, 5A): Supplies DC to the ECB and creates a constant magnetic field; Simple way to vary current;</li>
+            <li>AC Power: AC power connected to a the AC dimmer (TRIAC) for variable motor speed control.</li>
+        </ul>
 
       <h3><em>A. CHARACTERIZING THE EDDY CURRENT BRAKE</em></h3>
       <h4><em>Test 1: Manual speed sweeps</em></h4>
       <p><span class="label">What:</span> sweep speed from 0 to max at about 5 A.</p>
-      <figure>
-        <button class="video" data-id="VIDEO_ID" aria-label="Play speed sweep video"><span class="play"></span><span class="vlabel">[VIDEO: muted autoplay speed sweep]</span></button>
-        <figcaption>[Caption]</figcaption>
-      </figure>
+        <figure>
+        <button class="video" data-id="oxe9hDTUu9Y"
+                aria-label="Play speed sweep video">
+            <img src="https://img.youtube.com/vi/oxe9hDTUu9Y/hqdefault.jpg"
+                alt="Speed sweep test"
+                style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+            <span class="play"></span>
+            <span class="vlabel">Watch speed sweep test</span>
+        </button>
+        <figcaption>Manual speed sweep at approximately 5 A coil current.</figcaption>
+        </figure>
       <p><span class="label">Why:</span> gives brake torque as a function of coil current and rpm.</p>
       <p><span class="label">How:</span> the load arm converts mass to torque.</p>
       <figure>
